@@ -1,4 +1,4 @@
-# Lecture 02: Conditional Statements in C++
+# Conditional Statements in C++
 
 ## 1. Conditional Statements (`if`, `else if`, `else`)
 

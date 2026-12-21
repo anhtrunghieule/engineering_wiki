@@ -1,4 +1,4 @@
-# Lecture 03: Loop Statements in C++
+# Loop Statements in C++
 
 ## 1. Overview of Loop Statements in C++
 

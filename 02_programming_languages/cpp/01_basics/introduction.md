@@ -1,4 +1,4 @@
-# Introduction to C++ (Lecture 1 Summary)
+# Introduction to C++
 
 ## 1. Origins, Applications, and Compilation Model
 
