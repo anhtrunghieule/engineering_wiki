@@ -1,5 +1,9 @@
 # Loop Statements in C++
 
+This document summarizes all C++-related concepts, syntax rules, common loop techniques, and illustrative code examples.
+
+---
+
 ## 1. Overview of Loop Statements in C++
 
 C++ provides **3 loop statements**:

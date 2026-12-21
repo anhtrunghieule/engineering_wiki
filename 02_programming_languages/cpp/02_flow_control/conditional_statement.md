@@ -1,5 +1,9 @@
 # Conditional Statements in C++
 
+This document summarizes all C++-related concepts, syntax, and illustrative code examples.
+
+---
+
 ## 1. Conditional Statements (`if`, `else if`, `else`)
 
 ### 1.1 Two Cases (`if ... else`)
