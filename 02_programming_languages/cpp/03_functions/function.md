@@ -478,3 +478,20 @@ int main(){
 // Inside swap(): 5 3
 // After swap(): 5 3
 ```
+
+---
+
+## 6. Quick Reference Summary
+
+| Syntax | Purpose |
+| :--- | :--- |
+| `int add(int a, int b) { return a + b; }` | Define a function with return type, name, and parameters. |
+| `int add(int a, int b);` | Declare a prototype before use (definition can come later). |
+| `void f() { ... }` | Function that returns no value. |
+| `int x = 0;` inside / outside functions | Local variable (function scope) / global variable (whole file). |
+| `double f(double x, int p = 2);` | Default argument for trailing parameters. |
+| `int f(int);` / `double f(double);` | Overloading: same name, different parameter lists. |
+| `void f(int x)` | Pass by value: changes do not affect the caller. |
+| `void f(int &x)` | Pass by reference: changes affect the caller's variable. |
+| `void f(int a[], int n)` | Arrays are passed by address; changes affect the caller. |
+| `#ifndef H` / `#define H` / `#endif` + `#include "Function.h"` | Header guard and splitting code into multiple files. |

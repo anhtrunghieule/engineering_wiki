@@ -219,3 +219,19 @@ int main() {
 ### Product of Primes on the Secondary Diagonal
 * **Secondary diagonal**: Elements where **`j = n - 1 - i`** (i.e., `a[i][n - i - 1]`).
 * **Algorithm**: Loop `i` from `0` to `n - 1`; if `a[i][n - i - 1]` is prime, multiply it into `ans`.
+
+---
+
+## 8. Quick Reference Summary
+
+| Syntax | Purpose |
+| :--- | :--- |
+| `int a[3][4] = {{...}, {...}, {...}};` | Declare and initialize a 2D array (rows × columns). |
+| `sizeof(a) / sizeof(a[0])` | Number of rows. |
+| `sizeof(a[0]) / sizeof(a[0][0])` | Number of columns. |
+| `a[i][j]` | Element at row `i`, column `j` (no bounds check). |
+| `for (i...) for (j...)` | Traverse / read row by row (swap loops for column by column). |
+| `for (auto &row : a) for (int x : row)` | Range-based traversal. |
+| `i == 0 \|\| i == m - 1 \|\| j == 0 \|\| j == n - 1` | Element lies on the border. |
+| `a[i][i]` | Main diagonal of a square matrix. |
+| `a[i][n - 1 - i]` | Secondary diagonal of a square matrix. |

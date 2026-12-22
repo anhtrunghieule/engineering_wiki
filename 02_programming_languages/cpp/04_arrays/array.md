@@ -298,3 +298,20 @@ if(k >= 0 && k <= n - 1){
     n--;
 }
 ```
+
+---
+
+## 7. Quick Reference Summary
+
+| Syntax | Purpose |
+| :--- | :--- |
+| `int a[3] = {1, 2, 3};` | Declare and initialize a fixed-size 1D array. |
+| `int a[100] = {};` | Create a zero-initialized array. |
+| `sizeof(a) / sizeof(a[0])` | Number of elements (only for real arrays, not parameters). |
+| `a[i]` | Access element `i`; valid range `0 .. n - 1` (no bounds check). |
+| `for (int i = 0; i < n; i++)` / `for (int x : a)` | Traverse by index / by element. |
+| `for (int i = 0; i < n; i++) b[i] = a[i];` | Copy element by element (no `b = a`). |
+| `a[n++] = x;` | Append to the end (capacity permitting). |
+| `void f(int a[], int n)` | Pass an array together with its size. |
+| Shift right from `n` to `k`, then `a[k] = x; n++;` | Insert at position `k`. |
+| Shift left from `k`, then `n--;` | Remove at position `k`. |

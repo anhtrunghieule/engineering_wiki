@@ -256,3 +256,19 @@ while(i < 11);{
     i++;
 }
 ```
+
+---
+
+## 8. Quick Reference Summary
+
+| Syntax | Purpose |
+| :--- | :--- |
+| `for (int i = 0; i < n; i++) { ... }` | Repeat a known number of times. |
+| `while (c) { ... }` | Repeat while a condition holds (checked first). |
+| `do { ... } while (c);` | Run the body at least once, then check the condition. |
+| `break;` | Exit the innermost loop immediately. |
+| `continue;` | Skip to the next iteration. |
+| `while (cin >> x && x != 0)` | Read a sequence until `0` appears. |
+| `max = a[0]; if (x > max) max = x;` | Sentinel technique for finding a maximum. |
+| `bool ok = true; if (!cond) { ok = false; break; }` | Flag technique for checking a universal condition. |
+| `for (;;)` / `for (i = 0, j = n; ...; i++, j--)` | Omitted components / multiple begin and step expressions. |

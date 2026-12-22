@@ -264,3 +264,20 @@ L01P01.exe
 ```
 
 Mastering these seven building blocks—program structure, variable declarations, numeric types, `cin`/`cout` streams, division rules, and `g++` compilation—gives you everything needed to solve the introductory programming exercises in Lecture 1.
+
+---
+
+## 8. Quick Reference Summary
+
+| Syntax | Purpose |
+| :--- | :--- |
+| `#include <iostream>` / `using namespace std;` | Enable standard I/O and use `cin`/`cout` without `std::`. |
+| `int main() { ... return 0; }` | Program entry point; `0` means success. |
+| `int x = 5;` / `double y;` | Declare (and optionally initialize) variables of a given type. |
+| `cout << a << " " << b << endl;` | Print and chain multiple outputs. |
+| `cin >> a >> b;` | Read multiple whitespace-separated inputs. |
+| `cout << fixed << setprecision(2) << x;` | Print with 2 decimal places (needs `<iomanip>`). |
+| `9 / 2` vs. `9.0 / 2` | Integer (floor) division `4` vs. floating-point division `4.5`. |
+| `a % b` | Remainder of integer division. |
+| `x += 3;` / `x++;` | Compound assignment / increment. |
+| `g++ -o prog.exe prog.cpp` | Compile source into an executable. |

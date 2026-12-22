@@ -275,3 +275,22 @@ dtphuyen
 nvaminh
 nqchuong
 ```
+
+---
+
+## 10. Quick Reference Summary
+
+| Syntax | Purpose |
+| :--- | :--- |
+| `#include <string>` / `string s = "abc";` | Create a string. |
+| `cin >> s;` / `getline(cin, s);` | Read one word / a whole line. |
+| `cin.ignore(numeric_limits<streamsize>::max(), '\n');` | Discard the leftover newline before `getline`. |
+| `s.length()` / `s.size()` | Number of characters. |
+| `s1 + s2` / `s += "x";` | Concatenate / append. |
+| `s[i]` / `s[i] = 'A';` | Access / modify a character (strings are mutable). |
+| `'\n'` `'\t'` `'\\'` `'\"'` | Escape sequences. |
+| `(int)c` / `c - '0'` / `(char)(x + '0')` | Character code / digit value / digit character. |
+| `s1 == s2` / `s1 < s2` | Case-sensitive comparison. |
+| `tolower(static_cast<unsigned char>(c))` | Lowercase a character for case-insensitive work (`<cctype>`). |
+| `s.find(t, start)` / `string::npos` | Find a substring / "not found" value. |
+| `s.substr(start, length)` | Extract a substring by start index and length. |

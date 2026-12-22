@@ -525,3 +525,18 @@ else if (mark >= 8) {
     cout << "Excellent";
 }
 ```
+
+---
+
+## 7. Quick Reference Summary
+
+| Syntax | Purpose |
+| :--- | :--- |
+| `if (c) { ... } else { ... }` | Choose between two cases. |
+| `if (...) {} else if (...) {} else {}` | Choose among three or more mutually exclusive cases. |
+| `==` `!=` `<` `<=` `>` `>=` | Comparison operators (equality is `==`, not `=`). |
+| `&&` / `\|\|` / `!` | Logical AND / OR / NOT (short-circuit evaluation). |
+| `cond ? a : b` | Ternary operator: pick a value based on a condition. |
+| `switch (x) { case 1: ...; break; default: ...; }` | Branch on an integral/`char`/enum value. |
+| `case 1: case 2: ...; break;` | Fall-through to group cases that share one action. |
+| `if (n)` | Non-zero values are truthy, `0` is falsey. |
