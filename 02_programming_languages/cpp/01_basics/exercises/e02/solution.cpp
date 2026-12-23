@@ -9,5 +9,5 @@ int main() {
     double a = r * r * pi;
     double c = 2 * pi * r;
     cout << fixed << setprecision(2) << c << endl;
-    cout << fixed << setprecision(2) << a << endl; 
+    cout << fixed << setprecision(2) << a << endl;
 }
