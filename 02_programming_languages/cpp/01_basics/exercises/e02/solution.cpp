@@ -10,4 +10,5 @@ int main() {
     double c = 2 * pi * r;
     cout << fixed << setprecision(2) << c << endl;
     cout << fixed << setprecision(2) << a << endl;
+    return 0;
 }
