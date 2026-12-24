@@ -16,7 +16,11 @@ Convention: a vector written $(1,2,3)$ in the text is a column vector. Try each 
 
 **2.** Find the length of $v=(2,-3,6)$ and a unit vector in its direction.
 
-**3.** Compute $\begin{bmatrix}1&3\cr 2&-1\cr 0&4\end{bmatrix}\begin{bmatrix}2\cr 1\end{bmatrix}$ twice: once by rows, once as a combination of columns.
+**3.** Compute this product twice: once by rows, once as a combination of columns.
+
+$$
+\begin{bmatrix}1&3\cr 2&-1\cr 0&4\end{bmatrix}\begin{bmatrix}2\cr 1\end{bmatrix}
+$$
 
 **4.** Find the cosine of the angle between $(1,2,2)$ and $(2,-1,2)$.
 
@@ -34,11 +38,23 @@ Convention: a vector written $(1,2,3)$ in the text is a column vector. Try each 
 
 **10.** The columns of $A$ are $(1,2,3),(0,1,1),(2,5,7)$. Find a combination of the columns that gives the zero vector (not all coefficients zero). Is $A$ singular?
 
-**11.** With the difference matrix $D=\begin{bmatrix}1&0&0\cr -1&1&0\cr 0&-1&1\end{bmatrix}$, solve $Dx=(1,3,5)$. What do you notice about $x$?
+**11.** With the difference matrix
+
+$$
+D=\begin{bmatrix}1&0&0\cr -1&1&0\cr 0&-1&1\end{bmatrix}
+$$
+
+solve $Dx=(1,3,5)$. What do you notice about $x$?
 
 ### Challenge
 
-**12.** The cyclic difference matrix is $C=\begin{bmatrix}1&0&-1\cr -1&1&0\cr 0&-1&1\end{bmatrix}$. Show that $Cx=b$ is solvable only if $b_1+b_2+b_3=0$, and find all solutions of $Cx=(1,2,-3)$.
+**12.** The cyclic difference matrix is
+
+$$
+C=\begin{bmatrix}1&0&-1\cr -1&1&0\cr 0&-1&1\end{bmatrix}
+$$
+
+Show that $Cx=b$ is solvable only if $b_1+b_2+b_3=0$, and find all solutions of $Cx=(1,2,-3)$.
 
 **13.** Three planes: $x+y+z=2,\ x+2y+z=3,\ 2x+3y+2z=c$. For which $c$ do they have common points? Describe the common points geometrically.
 
