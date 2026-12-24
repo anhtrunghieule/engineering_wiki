@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" role="img">
+<title>Singular matrix: b in the plane of the columns or outside it</title>
+<rect width="960" height="400" fill="#fff"/>
+<text x="240.0" y="30.0" font-size="17" fill="#191919" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">b in the plane of the columns</text>
+<text x="240.0" y="382.0" font-size="14" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">infinitely many solutions</text>
+<line x1="200.0" y1="300.0" x2="126.4" y2="351.5" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<text x="116.6" y="362.4" font-size="13" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x</text>
+<line x1="200.0" y1="300.0" x2="411.6" y2="300.0" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<text x="423.6" y="304.0" font-size="13" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">y</text>
+<line x1="200.0" y1="300.0" x2="200.0" y2="70.0" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<text x="200.0" y="62.0" font-size="13" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">z</text>
+<polygon points="173.8,317.2 367.0,362.3 427.7,119.5 234.5,74.4" fill="#257de0" fill-opacity="0.14"/>
+<line x1="200.0" y1="300.0" x2="257.3" y2="313.4" stroke="#257de0" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="269.0,316.1 256.0,319.2 258.7,307.5" fill="#257de0" fill-opacity="1"/>
+<text x="273.0" y="336.1" font-size="15" fill="#191919" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">a₁</text>
+<line x1="200.0" y1="300.0" x2="243.1" y2="127.6" stroke="#f47230" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="246.0,116.0 248.9,129.1 237.3,126.2" fill="#f47230" fill-opacity="1"/>
+<text x="230.0" y="120.0" font-size="15" fill="#191919" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">a₂</text>
+<line x1="200.0" y1="300.0" x2="308.2" y2="142.0" stroke="#00b894" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="315.0,132.1 313.2,145.4 303.3,138.6" fill="#00b894" fill-opacity="1"/>
+<text x="327.0" y="124.1" font-size="15" fill="#191919" text-anchor="start" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">a₃ = a₁ + a₂</text>
+<line x1="200.0" y1="300.0" x2="349.8" y2="244.4" stroke="#191919" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="361.0,240.2 351.8,250.0 347.7,238.8" fill="#191919" fill-opacity="1"/>
+<text x="375.0" y="245.2" font-size="16" fill="#191919" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">b</text>
+<circle cx="200.0" cy="300.0" r="4" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="720.0" y="30.0" font-size="17" fill="#191919" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">b outside the plane</text>
+<text x="720.0" y="382.0" font-size="14" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">no solution</text>
+<line x1="660.0" y1="300.0" x2="586.4" y2="351.5" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<text x="576.6" y="362.4" font-size="13" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x</text>
+<line x1="660.0" y1="300.0" x2="871.6" y2="300.0" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<text x="883.6" y="304.0" font-size="13" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">y</text>
+<line x1="660.0" y1="300.0" x2="660.0" y2="70.0" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<text x="660.0" y="62.0" font-size="13" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">z</text>
+<polygon points="633.8,317.2 827.0,362.3 887.7,119.5 694.5,74.4" fill="#257de0" fill-opacity="0.14"/>
+<line x1="821.0" y1="240.2" x2="913.0" y2="219.5" stroke="#666666" stroke-width="1.5" stroke-linecap="round" opacity="1" stroke-dasharray="5 5"/>
+<circle cx="821.0" cy="240.2" r="4" fill="#666666" stroke="#fff" stroke-width="2"/>
+<line x1="660.0" y1="300.0" x2="717.3" y2="313.4" stroke="#257de0" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="729.0,316.1 716.0,319.2 718.7,307.5" fill="#257de0" fill-opacity="1"/>
+<text x="733.0" y="336.1" font-size="15" fill="#191919" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">a₁</text>
+<line x1="660.0" y1="300.0" x2="703.1" y2="127.6" stroke="#f47230" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="706.0,116.0 708.9,129.1 697.3,126.2" fill="#f47230" fill-opacity="1"/>
+<text x="690.0" y="120.0" font-size="15" fill="#191919" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">a₂</text>
+<line x1="660.0" y1="300.0" x2="768.2" y2="142.0" stroke="#00b894" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="775.0,132.1 773.2,145.4 763.3,138.6" fill="#00b894" fill-opacity="1"/>
+<text x="787.0" y="124.1" font-size="15" fill="#191919" text-anchor="start" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">a₃ = a₁ + a₂</text>
+<line x1="660.0" y1="300.0" x2="901.6" y2="223.1" stroke="#191919" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="913.0,219.5 903.4,228.9 899.7,217.4" fill="#191919" fill-opacity="1"/>
+<text x="927.0" y="224.5" font-size="16" fill="#191919" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">b</text>
+<circle cx="660.0" cy="300.0" r="4" fill="#191919" stroke="#fff" stroke-width="2"/>
+</svg>

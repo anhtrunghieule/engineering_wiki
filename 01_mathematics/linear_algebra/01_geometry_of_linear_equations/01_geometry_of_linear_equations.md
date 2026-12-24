@@ -22,6 +22,8 @@ What do all the combinations fill?
 | $u,v$ not parallel | a plane through $0$ |
 | $u,v,w$ with $w$ not in the plane of $u,v$ | all of $\mathbb{R}^3$ |
 
+![Combinations of one vector fill a line, of two non-parallel vectors a plane, of three independent vectors all of R3](img/01_linear_combinations.svg)
+
 The zero vector is always included, because all the coefficients may be zero.
 
 ## 2. Dot product, length and angle
@@ -42,6 +44,8 @@ $$
 \lVert v+w\rVert^2=\lVert v\rVert^2+2\thinspace v\cdot w+\lVert w\rVert^2\le\lVert v\rVert^2+2\lVert v\rVert\lVert w\rVert+\lVert w\rVert^2=(\lVert v\rVert+\lVert w\rVert)^2 .
 $$
 
+![The dot product is positive for an acute angle, zero for a right angle and negative for an obtuse angle; v, w and v+w form a triangle](img/02_dot_product_and_angle.svg)
+
 ## 3. Matrix times vector, two ways
 
 For $A$ with columns $a_1,\dots,a_n$:
@@ -58,6 +62,8 @@ $$
 $$
 
 Both ways use the same multiplications. The column way explains what the answer *means*.
+
+![The same product computed by rows as dot products and by columns as a combination](img/03_matrix_times_vector.svg)
 
 ## 4. The row picture and the column picture
 
@@ -79,6 +85,8 @@ $$
 
 With $x=1,\ y=2$: $(2,-1)+(-2,4)=(0,3)$. Same answer, different geometry.
 
+![Row picture: two lines meeting at (1,2). Column picture: one copy of column 1 plus two copies of column 2 reaches (0,3)](img/04_row_and_column_picture.svg)
+
 In three dimensions:
 
 | | Row picture | Column picture |
@@ -98,6 +106,8 @@ For a square $n\times n$ matrix the key question is: **can $Ax=b$ be solved for 
 
 In the row picture for $n=3$, singular cases include two parallel planes, three planes whose pairwise intersection lines are parallel (no common point), and three planes sharing a whole line.
 
+![Three singular cases: two parallel planes, parallel intersection lines, and one shared line](img/05_singular_row_picture.svg)
+
 Example with dependent columns, where column 3 = column 1 + column 2:
 
 $$
@@ -105,6 +115,8 @@ A=\begin{bmatrix}1&0&1\cr 2&1&3\cr 0&4&4\end{bmatrix}
 $$
 
 All combinations of its columns stay in one plane, so most vectors $b$ cannot be reached.
+
+![The three columns lie in one plane: b in the plane has infinitely many solutions, b outside it has none](img/05_singular_column_picture.svg)
 
 Rows and columns fail together. A square matrix has dependent rows exactly when it has dependent columns. (The proof comes with rank.)
 
@@ -114,6 +126,8 @@ Rows and columns fail together. A square matrix has dependent rows exactly when 
 - **Difference matrix:** $\begin{bmatrix}1&0&0\cr -1&1&0\cr 0&-1&1\end{bmatrix}x=(x_1,\ x_2-x_1,\ x_3-x_2)$.
 - Its inverse is the **sum matrix** $\begin{bmatrix}1&0&0\cr 1&1&0\cr 1&1&1\end{bmatrix}$, just as integration undoes differentiation.
 - The **cyclic** difference matrix, with rows $x_1-x_3,\ x_2-x_1,\ x_3-x_2$, is singular: every constant vector gives $0$, and the components of $Cx$ always add to $0$.
+
+![For x = (2,5,4), D gives the differences (2,3,-1) and S adds them back to x; the cyclic differences -2, 3, -1 add to 0](img/06_difference_and_sum_matrices.svg)
 
 ## Common mistakes
 

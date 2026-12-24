@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" role="img">
+<title>Difference and sum matrices undo each other; cyclic differences add to zero</title>
+<rect width="960" height="350" fill="#fff"/>
+<text x="300.0" y="30.0" font-size="17" fill="#191919" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Difference matrix D and sum matrix S</text>
+<text x="300.0" y="332.0" font-size="14" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">S(Dx) = x, so S is the inverse of D</text>
+<text x="800.0" y="30.0" font-size="17" fill="#191919" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Cyclic differences Cx</text>
+<text x="800.0" y="332.0" font-size="14" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">−2 + 3 + (−1) = 0</text>
+<line x1="25.0" y1="235.0" x2="175.0" y2="235.0" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<text x="100.0" y="64.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x</text>
+<rect x="38.0" y="183.0" width="28.0" height="52.0" rx="4" fill="#257de0" fill-opacity="1"/>
+<text x="52.0" y="176.0" font-size="14" fill="#191919" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2</text>
+<text x="52.0" y="297.0" font-size="11" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x₁</text>
+<rect x="86.0" y="105.0" width="28.0" height="130.0" rx="4" fill="#257de0" fill-opacity="1"/>
+<text x="100.0" y="98.0" font-size="14" fill="#191919" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">5</text>
+<text x="100.0" y="297.0" font-size="11" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x₂</text>
+<rect x="134.0" y="131.0" width="28.0" height="104.0" rx="4" fill="#257de0" fill-opacity="1"/>
+<text x="148.0" y="124.0" font-size="14" fill="#191919" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">4</text>
+<text x="148.0" y="297.0" font-size="11" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x₃</text>
+<line x1="180.0" y1="125.0" x2="210.0" y2="125.0" stroke="#666666" stroke-width="2" stroke-linecap="round" opacity="1"/>
+<polygon points="222.0,125.0 210.0,131.0 210.0,119.0" fill="#666666" fill-opacity="1"/>
+<text x="200.0" y="113.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">D</text>
+<line x1="230.0" y1="235.0" x2="380.0" y2="235.0" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<text x="305.0" y="64.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Dx</text>
+<rect x="243.0" y="183.0" width="28.0" height="52.0" rx="4" fill="#f47230" fill-opacity="1"/>
+<text x="257.0" y="176.0" font-size="14" fill="#191919" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2</text>
+<text x="257.0" y="297.0" font-size="11" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x₁</text>
+<rect x="291.0" y="157.0" width="28.0" height="78.0" rx="4" fill="#f47230" fill-opacity="1"/>
+<text x="305.0" y="150.0" font-size="14" fill="#191919" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">3</text>
+<text x="305.0" y="297.0" font-size="11" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x₂ − x₁</text>
+<rect x="339.0" y="235.0" width="28.0" height="26.0" rx="4" fill="#f47230" fill-opacity="1"/>
+<text x="353.0" y="277.0" font-size="14" fill="#191919" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">−1</text>
+<text x="353.0" y="297.0" font-size="11" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x₃ − x₂</text>
+<line x1="385.0" y1="125.0" x2="415.0" y2="125.0" stroke="#666666" stroke-width="2" stroke-linecap="round" opacity="1"/>
+<polygon points="427.0,125.0 415.0,131.0 415.0,119.0" fill="#666666" fill-opacity="1"/>
+<text x="405.0" y="113.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">S</text>
+<line x1="435.0" y1="235.0" x2="585.0" y2="235.0" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<text x="510.0" y="64.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">S(Dx)</text>
+<rect x="448.0" y="183.0" width="28.0" height="52.0" rx="4" fill="#257de0" fill-opacity="1"/>
+<text x="462.0" y="176.0" font-size="14" fill="#191919" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2</text>
+<text x="462.0" y="297.0" font-size="11" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2</text>
+<rect x="496.0" y="105.0" width="28.0" height="130.0" rx="4" fill="#257de0" fill-opacity="1"/>
+<text x="510.0" y="98.0" font-size="14" fill="#191919" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">5</text>
+<text x="510.0" y="297.0" font-size="11" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2 + 3</text>
+<rect x="544.0" y="131.0" width="28.0" height="104.0" rx="4" fill="#257de0" fill-opacity="1"/>
+<text x="558.0" y="124.0" font-size="14" fill="#191919" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">4</text>
+<text x="558.0" y="297.0" font-size="11" fill="#666666" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2 + 3 − 1</text>
+<line x1="818.2" y1="123.7" x2="870.4" y2="206.1" stroke="#f47230" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="876.8,216.3 865.3,209.3 875.5,202.9" fill="#f47230" fill-opacity="1"/>
+<text x="866.0" y="165.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">+3</text>
+<line x1="861.0" y1="245.0" x2="751.0" y2="245.0" stroke="#f47230" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="739.0,245.0 751.0,239.0 751.0,251.0" fill="#f47230" fill-opacity="1"/>
+<text x="800.0" y="267.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">−1</text>
+<line x1="723.2" y1="216.3" x2="775.4" y2="133.9" stroke="#f47230" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="781.8,123.7 780.5,137.1 770.3,130.7" fill="#f47230" fill-opacity="1"/>
+<text x="734.0" y="165.0" font-size="16" fill="#191919" text-anchor="end" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">−2</text>
+<circle cx="800" cy="95" r="30" fill="#fff" stroke="#257de0" stroke-width="2.5"/>
+<text x="800.0" y="100.0" font-size="14" fill="#191919" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x₁ = 2</text>
+<circle cx="895" cy="245" r="30" fill="#fff" stroke="#257de0" stroke-width="2.5"/>
+<text x="895.0" y="250.0" font-size="14" fill="#191919" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x₂ = 5</text>
+<circle cx="705" cy="245" r="30" fill="#fff" stroke="#257de0" stroke-width="2.5"/>
+<text x="705.0" y="250.0" font-size="14" fill="#191919" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x₃ = 4</text>
+</svg>
