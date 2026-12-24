@@ -1,4 +1,4 @@
-# Loop Statements (Java 25 vs. Traditional Java)
+# Loop Statements in Java (Java 25 vs. Traditional Java)
 
 ## 1. Iteration Fundamentals
 
