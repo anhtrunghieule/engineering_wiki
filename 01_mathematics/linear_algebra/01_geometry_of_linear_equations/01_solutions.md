@@ -1,9 +1,3 @@
----
-title: "01. Solutions: The Geometry of Linear Equations"
-date: 2026-12-24
-tags: [linear-algebra, mit-18-06, solutions]
----
-
 # 01. Solutions: The Geometry of Linear Equations
 
 Convention: a vector written $(1,2,3)$ in the text is a column vector. Problems: [01. Problem Set](01_problem_set.md). Theory: [01. The Geometry of Linear Equations](01_geometry_of_linear_equations.md).
