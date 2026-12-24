@@ -1,9 +1,3 @@
----
-title: "01. The Geometry of Linear Equations"
-date: 2026-12-23
-tags: [linear-algebra, mit-18-06, notes]
----
-
 # 01. The Geometry of Linear Equations
 
 Convention: a vector written $(1,2,3)$ in the text is a column vector. Practice: [15 problems with solutions](01_problem_set.md).
