@@ -1,4 +1,4 @@
-# AWS Certified Cloud Practitioner — Course Introduction
+# AWS Certified Cloud Practitioner (CLF-C02) — Course Introduction
 
 ## 1. Target Audience & Certification Value
 
