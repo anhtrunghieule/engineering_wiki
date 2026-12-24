@@ -123,8 +123,18 @@ Rows and columns fail together. A square matrix has dependent rows exactly when 
 ## 6. Useful special matrices
 
 - **Identity** $I$: $Ix=x$ for every $x$.
-- **Difference matrix:** $\begin{bmatrix}1&0&0\cr -1&1&0\cr 0&-1&1\end{bmatrix}x=(x_1,\ x_2-x_1,\ x_3-x_2)$.
-- Its inverse is the **sum matrix** $\begin{bmatrix}1&0&0\cr 1&1&0\cr 1&1&1\end{bmatrix}$, just as integration undoes differentiation.
+- **Difference matrix** $D$, which takes differences of neighbouring components:
+
+$$
+Dx=\begin{bmatrix}1&0&0\cr -1&1&0\cr 0&-1&1\end{bmatrix}\begin{bmatrix}x_1\cr x_2\cr x_3\end{bmatrix}=\begin{bmatrix}x_1\cr x_2-x_1\cr x_3-x_2\end{bmatrix}
+$$
+
+- Its inverse is the **sum matrix** $S$, just as integration undoes differentiation:
+
+$$
+S=D^{-1}=\begin{bmatrix}1&0&0\cr 1&1&0\cr 1&1&1\end{bmatrix}
+$$
+
 - The **cyclic** difference matrix, with rows $x_1-x_3,\ x_2-x_1,\ x_3-x_2$, is singular: every constant vector gives $0$, and the components of $Cx$ always add to $0$.
 
 ![For x = (2,5,4), D gives the differences (2,3,-1) and S adds them back to x; the cyclic differences -2, 3, -1 add to 0](img/06_difference_and_sum_matrices.svg)
