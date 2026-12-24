@@ -439,17 +439,9 @@ System.out.println(p2.toString());
 
 ## 7. Object Copying vs. Reference Aliasing, and POJOs
 
-### 7.1 Reference Aliasing vs. Independent Copies
+### 7.1 Creating Independent Copies
 
-Because Java object variables store references, `Fraction b = a;` creates an **alias** pointing to the same object—modifying `b` also changes what `a` observes:
-
-```java
-// Traditional Java aliasing example
-Fraction a = new Fraction(3, 4);
-Fraction b = a;
-b.setNum(3000);
-System.out.println(a); // 3000 4
-```
+`Fraction b = a;` only creates an **alias**, so modifying `b` also changes what `a` observes (see aliasing in [References](../07_pointer/pointer.md), section 3).
 
 To create an independent duplicate, implement an explicit copy method (such as `clone()` or `copy()`) or a copy constructor:
 
@@ -555,7 +547,7 @@ void main() {
 
 ### 8.3 Dynamic Collections with `ArrayList` (Traditional Java)
 
-When the number of objects is not fixed at compile time, use `ArrayList<T>` (add with `a.add(obj)` and access by index with `a.get(i)`):
+When the number of objects is not fixed at compile time, use [`ArrayList<T>`](../08_collections/array_list.md) (add with `a.add(obj)` and access by index with `a.get(i)`):
 
 ```java
 // Traditional Java: reading n fractions into ArrayList<Fraction>

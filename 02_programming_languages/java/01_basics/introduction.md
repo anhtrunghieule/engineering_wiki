@@ -215,7 +215,7 @@ public class Main {
 }
 ```
 
-`Scanner.nextLine()` reads an entire line, whereas `nextInt()` reads only an integer token and may leave the trailing line separator in the buffer for a subsequent `nextLine()`. A consistent strategy is to read complete lines and parse them (for example, with `Integer.parseInt`).
+`Scanner.nextLine()` reads an entire line, whereas `nextInt()` reads only an integer token and may leave the trailing line separator in the buffer for a subsequent `nextLine()`. A consistent strategy is to read complete lines and parse them (for example, with `Integer.parseInt`). See [Strings](../05_string/string.md), section 3.2, for the resulting empty-string bug and its fix.
 
 ---
 

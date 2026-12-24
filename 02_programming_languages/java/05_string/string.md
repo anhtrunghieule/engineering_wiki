@@ -81,38 +81,17 @@ IO.println(text); // Java 25
 
 ## 3. Reading Strings and Handling Input: Java 25 vs. Traditional Java
 
-### 3.1 Version Comparison Summary
+Basic console I/O (`IO`, `Scanner`, parsing numbers) is covered in [Introduction to Java](../01_basics/introduction.md), section 3; handling invalid numeric text is covered in [Exceptions](../09_practical_java/01_exception_handling/exception.md). This section covers only what is specific to strings.
+
+### 3.1 Reading a Line, a Token, or a Character
 
 | Aspect | Java 25 (Compact Source Style) | Traditional Java (Class-Based Style) |
 | --- | --- | --- |
 | **Read an entire line** | `IO.readln()` or `IO.readln(prompt)` (returns `String`, or `null` at EOF) | `Scanner sc = new Scanner(System.in);` → `sc.nextLine()` |
 | **Read a single token** | Read line with `IO.readln()` then `split(...)` | `sc.next()` (skips leading whitespace, stops at next whitespace) |
 | **Read a `char`** | `IO.readln().charAt(0)` (check non-null and non-empty) | `sc.nextLine().charAt(0)` (line must be non-empty) |
-| **Print to console** | `IO.print(...)`, `IO.println(...)` | `System.out.print(...)`, `System.out.println(...)`, `System.out.printf(...)` |
-| **Number parsing** | `Integer.parseInt(line.strip())`, `Double.parseDouble(...)` | `sc.nextInt()`, `sc.nextDouble()`, or `Integer.parseInt(...)` |
 
-### 3.2 Java 25: Line-Oriented Input with `java.lang.IO`
-
-In **Java 25**, `IO.readln()` reads a complete line of text as a `String` (or `null` at end-of-input). To convert input text to numbers, use parsing methods and handle `NumberFormatException` where invalid input is possible:
-
-```java
-void main() {
-    String name = IO.readln("Name: ");
-    String line = IO.readln("Quantity: ");
-    if (line != null) {
-        try {
-            int quantity = Integer.parseInt(line.strip());
-            IO.println(name + " ordered " + quantity + " items.");
-        } catch (NumberFormatException e) {
-            IO.println("Expected a whole number.");
-        }
-    }
-}
-```
-
-* Avoid mixing `java.lang.IO` reads with `Scanner` or other readers on `System.in` in the same process due to internal buffering.
-
-### 3.3 Traditional Java: `Scanner` Token vs. Line Input and the Empty-String Bug
+### 3.2 Traditional Java: `Scanner` Token vs. Line Input and the Empty-String Bug
 
 In **Traditional Java**, `Scanner` distinguishes between reading **one token** (`sc.next()`) and reading **an entire line** (`sc.nextLine()`):
 

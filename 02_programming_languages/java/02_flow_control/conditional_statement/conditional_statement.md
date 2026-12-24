@@ -537,20 +537,9 @@ void main() {
 ## 7. Reference Equality vs. Value Equality
 
 * **Primitive types**: `==` compares actual values.
-* **Object references** (such as `String`): `==` tests whether two variables point to the **same object in memory** (or are both `null`), **not** whether their text contents are equal.
-* **Comparing `String` contents**: Always use `.equals(...)` or `.equalsIgnoreCase(...)`.
+* **Object references** (such as `String`): `==` tests whether both refer to the **same object**, not whether the contents are equal. Compare text with `"open".equals(command)`, which is also safe when `command` is `null`.
 
-**Java 25 Example**:
-
-```java
-String command = new String("open");
-IO.println(command == "open");        // false (different String objects)
-IO.println("open".equals(command));   // true  (same text content)
-```
-
-*(In **Traditional Java**, replace `IO.println(...)` with `System.out.println(...)`.)*
-
-Placing the constant string literal first (`"open".equals(command)`) safely returns `false` instead of throwing a `NullPointerException` if `command` is `null`.
+See [Strings](../../05_string/string.md), section 6.1, for examples.
 
 ---
 

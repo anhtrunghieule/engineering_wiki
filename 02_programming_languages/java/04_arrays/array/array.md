@@ -185,19 +185,11 @@ for (int i = 0; i < a.length; i++) {
 
 ## 5. Copying, Slicing, Appending, Inserting, and Removing Elements
 
-Because a Java array has a fixed length once created, resizing operations (appending, inserting, or removing) allocate a new array of the updated size and copy elements over.
+Because a Java array has a fixed length once created, resizing operations (appending, inserting, or removing) allocate a new array of the updated size and copy elements over. When the number of elements changes often, use an [ArrayList](../../08_collections/array_list.md) instead.
 
-### 5.1 Copying Arrays (Reference Aliasing Pitfall vs. Independent Copy)
+### 5.1 Copying Arrays
 
-Assigning `b = a` does **not** copy the array's contents—both `a` and `b` point to the **same** array object in memory, so modifying `b[0]` also modifies `a[0]`:
-
-```java
-// Pitfall: b and a share the same array
-int[] a = {10, 20, 30};
-int[] b = a;
-b[0] = 100;
-System.out.println(a[0]); // 100
-```
+Assigning `b = a` does **not** copy the array; it only creates an alias to the same array (see aliasing in [References](../../07_pointer/pointer.md), section 3).
 
 To create an independent copy of a primitive array, allocate a new array and copy each element (or use `Arrays.copyOf`):
 
@@ -311,7 +303,7 @@ if (k >= 0 && k <= a.length - 1) {
 
 ## 6. Passing and Returning Arrays in Methods
 
-Array references are **passed by value** in Java. A method receives a copy of the reference pointing to the same array object, so modifying `a[i]` inside the method updates the caller's array.
+Modifying `a[i]` inside a method updates the caller's array, because the method receives a copy of the reference to the same array (see pass-by-value in [References](../../07_pointer/pointer.md), section 6).
 
 **Java 25**:
 

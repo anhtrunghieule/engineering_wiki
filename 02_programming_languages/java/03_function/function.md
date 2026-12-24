@@ -117,7 +117,7 @@ public class Utilities {
         if (n < 2) {
             return false;
         }
-        for (int i = 2; i < Math.sqrt(n) + 1; i++) {
+        for (int i = 2; i <= Math.sqrt(n); i++) {
             if (n % i == 0) {
                 return false;
             }
@@ -348,90 +348,9 @@ Local variables must be **definitely assigned** before being read, whereas class
 
 ## 6. Parameter Passing: Pass-by-Value (Primitives vs. References)
 
-Java **always passes arguments by value**. Every parameter receives a copy of the argument's value. However, the observable effect differs between **primitive types** (and immutable `String`) and **mutable reference types** (arrays, `ArrayList`, custom objects).
+Java **always passes arguments by value**: a parameter receives a copy of the primitive value or a copy of the reference. A method can therefore mutate a caller's array or object, but can never reassign the caller's variable.
 
-### 6.1 Primitive Parameters (Caller Variable Unchanged)
-
-For primitives (`int`, `long`, `float`, `double`, `boolean`, `char`, etc.), the method receives a copy of the value. Modifying the parameter inside the method does **not** affect the caller's variable:
-
-**Java 25**:
-
-```java
-void change(int n) {
-    n = 99;
-}
-
-void main() {
-    int original = 5;
-    change(original);
-    IO.println(original); // 5
-}
-```
-
-**Traditional Java** (with `System.identityHashCode` illustrating value copy):
-
-```java
-public class L04 {
-    static void f1(int a) {
-        a = 5;
-    }
-
-    public static void main(String[] args) {
-        int x = 10;
-        f1(x);
-        System.out.println(x); // 10 (unchanged)
-    }
-}
-```
-
-To update a primitive in the caller, return the new value and reassign it:
-
-```java
-int increased(int n) {
-    return n + 1;
-}
-
-// Inside main:
-int count = 5;
-count = increased(count); // 6
-```
-
-### 6.2 Reference Parameters (Mutating Object vs. Reassigning Reference)
-
-For reference types (`int[]`, `ArrayList`, or custom objects like `Product`), the copied value is a **reference** pointing to the same object in memory. Therefore:
-* **Mutating the object's contents** (e.g., `a[0] = 5;`) **is visible** to the caller.
-* **Reassigning the parameter itself** (e.g., `a = new int[] {100};`) only changes the local copy of the reference and does **not** affect the caller's variable.
-
-**Traditional Java**:
-
-```java
-public class L04 {
-    static void f2(int[] a) {
-        a[0] = 5;
-    }
-
-    public static void main(String[] args) {
-        int[] x = {1, 2, 3};
-        f2(x);
-        System.out.println(x[0]); // 5 (mutated through shared reference)
-    }
-}
-```
-
-**Java 25** (mutation vs. local reassignment):
-
-```java
-void update(int[] a) {
-    a[0] = 50;             // mutates caller's array
-    a = new int[] {100};   // only reassigns local reference
-}
-
-void main() {
-    int[] numbers = {10, 20};
-    update(numbers);
-    IO.println(numbers[0]); // 50, not 100
-}
-```
+See [References and Memory Management](../07_pointer/pointer.md), section 6, for the full explanation and examples.
 
 ---
 
