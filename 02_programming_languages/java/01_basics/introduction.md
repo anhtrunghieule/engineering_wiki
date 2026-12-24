@@ -349,8 +349,3 @@ The quick reference table below summarizes essential Java syntax, distinguishing
 | **Read** | `IO.readln("Input: ");` | `Scanner` (`input.nextLine()`) |
 | **Parse** | `Integer.parseInt(text)` | `Integer.parseInt(text)` |
 | **Launch** | `java Main.java` (or `javac` + `java`) | `javac Main.java`, then `java Main` |
-
-### Sources
-
-* **TAMK PL1**: Hello Java; Variables, Types and Operators; Loops — IO quick reference; Strings — console IO; Arrays — arguments.
-* **Java 25 Documentation**: Oracle Java 25 Compact Source Files and Instance Main Methods guide; `java.lang.IO` API; Java Language Specification (JLS) §4 and §5.
