@@ -1,6 +1,6 @@
 # 01. The Geometry of Linear Equations
 
-Convention: a vector written $(1,2,3)$ in the text is a column vector. Practice: [15 problems with solutions](01_problem_set.md).
+Convention: a vector written $(1,2,3)$ in the text is a column vector.
 
 ## What this topic is about
 
@@ -157,7 +157,5 @@ $$
 - Session title and order: [18.06 calendar, MIT OpenCourseWare](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/calendar/)
 - Assigned reading: Strang, *Introduction to Linear Algebra*, 4th ed. sections 1.1–2.1; 5th ed. sections 1.1–2.1 ([readings page](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/readings/))
 - Related video: [Lecture 1](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-1-the-geometry-of-linear-equations/)
-
-The explanations and examples are written for these notes, not copied from the course.
 
 Related: [02. Elimination with Matrices](../02_elimination_with_matrices/02_elimination_with_matrices.md) · [06. Vector Spaces and Subspaces](../06_vector_spaces_and_subspaces/06_vector_spaces_and_subspaces.md)
