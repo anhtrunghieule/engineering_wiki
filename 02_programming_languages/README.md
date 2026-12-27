@@ -7,7 +7,7 @@
 
 ## Overview
 
-This domain documents the fundamentals of three programming languages. All three follow the same topic numbering, so a concept learned in one language can be looked up quickly in another.
+This domain covers the fundamentals of three programming languages. All three share the same topic numbering, so once you've learned a concept in one language, you can quickly find its counterpart in the others. Each topic also comes with exercises
 
 ## Folder structure
 
@@ -41,14 +41,6 @@ This domain documents the fundamentals of three programming languages. All three
 - [Date and time](java/09_practical_java/03_date_and_time/date_and_time.md)
 - [Debugging](java/09_practical_java/04_debugging/debugging.md)
 - [Development tools](java/09_practical_java/05_dev_tools/development_tools.md)
-
-### Exercises
-
-C++ includes exercises with a problem statement (`problem.md`) and a solution (`solution.cpp`):
-
-- [Basics](cpp/01_basics/exercises/)
-- [Conditional statements](cpp/02_flow_control/conditional_statement/exercises/)
-- [Loop statements](cpp/02_flow_control/loop_statement/exercises/)
 
 ## Status
 
