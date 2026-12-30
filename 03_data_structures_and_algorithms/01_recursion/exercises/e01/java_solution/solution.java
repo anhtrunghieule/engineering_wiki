@@ -11,5 +11,6 @@ public class solution {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         System.out.print(biggest_odd_divisor(n));
+        sc.close();
     }
 }
