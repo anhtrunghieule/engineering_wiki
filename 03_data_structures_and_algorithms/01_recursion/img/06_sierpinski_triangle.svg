@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" role="img">
+<title>Sierpinski triangle at recursion depths 0 to 3</title>
+<rect width="960" height="250" fill="#fff"/>
+<polygon points="30.00,190.00 225.00,190.00 127.50,21.13" fill="#00b894"/>
+<text x="127" y="216" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">depth 0</text>
+<text x="127" y="236" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">1 triangle</text>
+<polygon points="265.00,190.00 362.50,190.00 313.75,105.56" fill="#00b894"/>
+<polygon points="362.50,190.00 460.00,190.00 411.25,105.56" fill="#00b894"/>
+<polygon points="313.75,105.56 411.25,105.56 362.50,21.13" fill="#00b894"/>
+<text x="362" y="216" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">depth 1</text>
+<text x="362" y="236" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">3 triangles</text>
+<polygon points="500.00,190.00 548.75,190.00 524.38,147.78" fill="#00b894"/>
+<polygon points="548.75,190.00 597.50,190.00 573.12,147.78" fill="#00b894"/>
+<polygon points="524.38,147.78 573.12,147.78 548.75,105.56" fill="#00b894"/>
+<polygon points="597.50,190.00 646.25,190.00 621.88,147.78" fill="#00b894"/>
+<polygon points="646.25,190.00 695.00,190.00 670.62,147.78" fill="#00b894"/>
+<polygon points="621.88,147.78 670.62,147.78 646.25,105.56" fill="#00b894"/>
+<polygon points="548.75,105.56 597.50,105.56 573.12,63.34" fill="#00b894"/>
+<polygon points="597.50,105.56 646.25,105.56 621.88,63.34" fill="#00b894"/>
+<polygon points="573.12,63.34 621.88,63.34 597.50,21.13" fill="#00b894"/>
+<text x="597" y="216" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">depth 2</text>
+<text x="597" y="236" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">9 triangles</text>
+<polygon points="735.00,190.00 759.38,190.00 747.19,168.89" fill="#00b894"/>
+<polygon points="759.38,190.00 783.75,190.00 771.56,168.89" fill="#00b894"/>
+<polygon points="747.19,168.89 771.56,168.89 759.38,147.78" fill="#00b894"/>
+<polygon points="783.75,190.00 808.12,190.00 795.94,168.89" fill="#00b894"/>
+<polygon points="808.12,190.00 832.50,190.00 820.31,168.89" fill="#00b894"/>
+<polygon points="795.94,168.89 820.31,168.89 808.12,147.78" fill="#00b894"/>
+<polygon points="759.38,147.78 783.75,147.78 771.56,126.67" fill="#00b894"/>
+<polygon points="783.75,147.78 808.12,147.78 795.94,126.67" fill="#00b894"/>
+<polygon points="771.56,126.67 795.94,126.67 783.75,105.56" fill="#00b894"/>
+<polygon points="832.50,190.00 856.88,190.00 844.69,168.89" fill="#00b894"/>
+<polygon points="856.88,190.00 881.25,190.00 869.06,168.89" fill="#00b894"/>
+<polygon points="844.69,168.89 869.06,168.89 856.88,147.78" fill="#00b894"/>
+<polygon points="881.25,190.00 905.62,190.00 893.44,168.89" fill="#00b894"/>
+<polygon points="905.62,190.00 930.00,190.00 917.81,168.89" fill="#00b894"/>
+<polygon points="893.44,168.89 917.81,168.89 905.62,147.78" fill="#00b894"/>
+<polygon points="856.88,147.78 881.25,147.78 869.06,126.67" fill="#00b894"/>
+<polygon points="881.25,147.78 905.62,147.78 893.44,126.67" fill="#00b894"/>
+<polygon points="869.06,126.67 893.44,126.67 881.25,105.56" fill="#00b894"/>
+<polygon points="783.75,105.56 808.12,105.56 795.94,84.45" fill="#00b894"/>
+<polygon points="808.12,105.56 832.50,105.56 820.31,84.45" fill="#00b894"/>
+<polygon points="795.94,84.45 820.31,84.45 808.12,63.34" fill="#00b894"/>
+<polygon points="832.50,105.56 856.88,105.56 844.69,84.45" fill="#00b894"/>
+<polygon points="856.88,105.56 881.25,105.56 869.06,84.45" fill="#00b894"/>
+<polygon points="844.69,84.45 869.06,84.45 856.88,63.34" fill="#00b894"/>
+<polygon points="808.12,63.34 832.50,63.34 820.31,42.23" fill="#00b894"/>
+<polygon points="832.50,63.34 856.88,63.34 844.69,42.23" fill="#00b894"/>
+<polygon points="820.31,42.23 844.69,42.23 832.50,21.13" fill="#00b894"/>
+<text x="832" y="216" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">depth 3</text>
+<text x="832" y="236" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">27 triangles</text>
+</svg>

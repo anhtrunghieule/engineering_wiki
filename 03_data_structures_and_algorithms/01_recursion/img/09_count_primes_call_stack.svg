@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 245" width="960" height="245" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" role="img">
+<title>Call stack while counting primes in 7, 8, 9, 2</title>
+<defs><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666666"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#00b894"/></marker></defs>
+<rect width="960" height="245" fill="#fff"/>
+<path d="M45 34 L45 150 L225 150 L225 34" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<rect x="48" y="114" width="174" height="33" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="135" y="135.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">main()</text>
+<rect x="48" y="78" width="174" height="33" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="135" y="99.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">countPrimes()</text>
+<rect x="48" y="42" width="174" height="33" rx="3" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="135" y="63.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">isPrime(7)</text>
+<path d="M135 158 L135 184" fill="none" stroke="#00b894" stroke-width="1.8" marker-end="url(#a00b894)"/>
+<text x="135" y="203" font-size="14" fill="#00b894" text-anchor="middle" font-weight="600" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">true</text>
+<text x="135" y="226" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">count = 1</text>
+<path d="M231 90 L269 90" fill="none" stroke="#666666" stroke-width="1.8" marker-end="url(#a666666)"/>
+<path d="M275 34 L275 150 L455 150 L455 34" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<rect x="278" y="114" width="174" height="33" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="365" y="135.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">main()</text>
+<rect x="278" y="78" width="174" height="33" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="365" y="99.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">countPrimes()</text>
+<rect x="278" y="42" width="174" height="33" rx="3" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="365" y="63.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">isPrime(8)</text>
+<path d="M365 158 L365 184" fill="none" stroke="#666666" stroke-width="1.8" marker-end="url(#a666666)"/>
+<text x="365" y="203" font-size="14" fill="#666666" text-anchor="middle" font-weight="600" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">false</text>
+<text x="365" y="226" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">count = 1</text>
+<path d="M461 90 L499 90" fill="none" stroke="#666666" stroke-width="1.8" marker-end="url(#a666666)"/>
+<path d="M505 34 L505 150 L685 150 L685 34" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<rect x="508" y="114" width="174" height="33" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="595" y="135.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">main()</text>
+<rect x="508" y="78" width="174" height="33" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="595" y="99.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">countPrimes()</text>
+<rect x="508" y="42" width="174" height="33" rx="3" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="595" y="63.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">isPrime(9)</text>
+<path d="M595 158 L595 184" fill="none" stroke="#666666" stroke-width="1.8" marker-end="url(#a666666)"/>
+<text x="595" y="203" font-size="14" fill="#666666" text-anchor="middle" font-weight="600" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">false</text>
+<text x="595" y="226" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">count = 1</text>
+<path d="M691 90 L729 90" fill="none" stroke="#666666" stroke-width="1.8" marker-end="url(#a666666)"/>
+<path d="M735 34 L735 150 L915 150 L915 34" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<rect x="738" y="114" width="174" height="33" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="825" y="135.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">main()</text>
+<rect x="738" y="78" width="174" height="33" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="825" y="99.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">countPrimes()</text>
+<rect x="738" y="42" width="174" height="33" rx="3" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="825" y="63.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">isPrime(2)</text>
+<path d="M825 158 L825 184" fill="none" stroke="#00b894" stroke-width="1.8" marker-end="url(#a00b894)"/>
+<text x="825" y="203" font-size="14" fill="#00b894" text-anchor="middle" font-weight="600" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">true</text>
+<text x="825" y="226" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">count = 2</text>
+</svg>

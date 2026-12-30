@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 300" width="930" height="300" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" role="img">
+<title>Frames accumulate until the stack limit is exceeded</title>
+<rect width="930" height="300" fill="#fff"/>
+<path d="M25 74 L25 262 L155 262 L155 74" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<rect x="28" y="232" width="124" height="27" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="90" y="250.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">main()</text>
+<rect x="28" y="202" width="124" height="27" rx="3" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="90" y="220.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(100)</text>
+<path d="M175 74 L175 262 L305 262 L305 74" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<rect x="178" y="232" width="124" height="27" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="240" y="250.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">main()</text>
+<rect x="178" y="202" width="124" height="27" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="240" y="220.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(100)</text>
+<rect x="178" y="172" width="124" height="27" rx="3" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="240" y="190.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(99)</text>
+<path d="M325 74 L325 262 L455 262 L455 74" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<rect x="328" y="232" width="124" height="27" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="390" y="250.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">main()</text>
+<rect x="328" y="202" width="124" height="27" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="390" y="220.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(100)</text>
+<rect x="328" y="172" width="124" height="27" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="390" y="190.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(99)</text>
+<rect x="328" y="142" width="124" height="27" rx="3" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="390" y="160.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(98)</text>
+<path d="M475 74 L475 262 L605 262 L605 74" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<rect x="478" y="232" width="124" height="27" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="540" y="250.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">main()</text>
+<rect x="478" y="202" width="124" height="27" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="540" y="220.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(100)</text>
+<rect x="478" y="172" width="124" height="27" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="540" y="190.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(99)</text>
+<rect x="478" y="142" width="124" height="27" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="540" y="160.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(98)</text>
+<rect x="478" y="112" width="124" height="27" rx="3" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="540" y="130.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(97)</text>
+<text x="640" y="170" font-size="20" fill="#666666" text-anchor="middle" font-weight="400">. . .</text>
+<path d="M690 74 L690 262 L840 262 L840 74" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<rect x="693" y="232" width="144" height="27" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="765" y="250.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">main()</text>
+<rect x="693" y="202" width="144" height="27" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="765" y="220.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(100)</text>
+<rect x="693" y="172" width="144" height="27" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="765" y="190.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(99)</text>
+<rect x="693" y="142" width="144" height="27" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="765" y="160.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">. . .</text>
+<rect x="693" y="112" width="144" height="27" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="765" y="130.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(k + 1)</text>
+<rect x="693" y="82" width="144" height="27" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="765" y="100.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(k)</text>
+<path d="M670 74 L860 74" fill="none" stroke="#f47230" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="868" y="79" font-size="13" fill="#f47230" text-anchor="start" font-weight="600">limit</text>
+<rect x="693" y="43" width="144" height="27" rx="3" fill="#fdebe0" stroke="#f47230" stroke-width="1.5"/>
+<text x="765" y="61.18" font-size="13" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(k - 1)</text>
+<text x="765" y="29" font-size="15" fill="#f47230" text-anchor="middle" font-weight="600">Stack Overflow</text>
+<text x="90" y="284" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">call f(100)</text>
+<text x="240" y="284" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">call f(99)</text>
+<text x="390" y="284" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">call f(98)</text>
+<text x="540" y="284" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">call f(97)</text>
+<text x="765" y="284" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">too many frames</text>
+</svg>

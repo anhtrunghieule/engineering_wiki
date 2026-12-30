@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" role="img">
+<title>Normal function calls and a recursive call</title>
+<defs><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666666"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#00b894"/></marker></defs>
+<rect width="960" height="320" fill="#fff"/>
+<text x="480" y="30" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">Normal calls: a function calls a different function</text>
+<rect x="60" y="55" width="150" height="44" rx="6" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="135" y="82.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">main()</text>
+<path d="M210 77 L268 77" fill="none" stroke="#666666" stroke-width="1.8" marker-end="url(#a666666)"/>
+<rect x="270" y="55" width="150" height="44" rx="6" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="345" y="82.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">isPrime()</text>
+<text x="690" y="82" font-size="14" fill="#666666" text-anchor="start" font-weight="400">is one number prime?</text>
+<rect x="60" y="120" width="150" height="44" rx="6" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="135" y="147.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">main()</text>
+<path d="M210 142 L268 142" fill="none" stroke="#666666" stroke-width="1.8" marker-end="url(#a666666)"/>
+<rect x="270" y="120" width="150" height="44" rx="6" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="345" y="147.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">countPrimes()</text>
+<path d="M420 142 L478 142" fill="none" stroke="#666666" stroke-width="1.8" marker-end="url(#a666666)"/>
+<rect x="480" y="120" width="150" height="44" rx="6" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="555" y="147.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">isPrime()</text>
+<text x="690" y="147" font-size="14" fill="#666666" text-anchor="start" font-weight="400">how many primes in an array?</text>
+<path d="M60 192 L900 192" fill="none" stroke="#e7e7e7" stroke-width="1.8"/>
+<text x="480" y="225" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">Recursive call: a function calls itself on smaller data</text>
+<rect x="60" y="250" width="120" height="44" rx="6" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="120" y="277.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(n)</text>
+<path d="M180 272 L238 272" fill="none" stroke="#00b894" stroke-width="1.8" marker-end="url(#a00b894)"/>
+<rect x="240" y="250" width="120" height="44" rx="6" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="300" y="277.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(n - 1)</text>
+<path d="M360 272 L418 272" fill="none" stroke="#00b894" stroke-width="1.8" marker-end="url(#a00b894)"/>
+<rect x="420" y="250" width="120" height="44" rx="6" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="480" y="277.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(n - 2)</text>
+<path d="M540 272 L598 272" fill="none" stroke="#00b894" stroke-width="1.8" marker-end="url(#a00b894)"/>
+<text x="620" y="277" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">. . .</text>
+<path d="M645 272 L698 272" fill="none" stroke="#00b894" stroke-width="1.8" marker-end="url(#a00b894)"/>
+<rect x="700" y="250" width="160" height="44" rx="6" fill="#fdebe0" stroke="#f47230" stroke-width="1.5"/>
+<text x="780" y="277.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">base case</text>
+</svg>

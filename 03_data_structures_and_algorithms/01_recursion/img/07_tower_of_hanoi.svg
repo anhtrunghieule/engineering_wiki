@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" role="img">
+<title>The three recursive steps of Tower of Hanoi for three disks</title>
+<rect width="960" height="440" fill="#fff"/>
+<text x="240" y="28" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">Start</text>
+<text x="240" y="49" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">n = 3 disks on A</text>
+<path d="M45 180 L435 180" fill="none" stroke="#191919" stroke-width="1.8"/>
+<path d="M110 75 L110 180" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<text x="110" y="200" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">A (from)</text>
+<rect x="56" y="154" width="108" height="23" rx="5" fill="#f47230"/>
+<text x="110" y="170.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">3</text>
+<rect x="69" y="129" width="82" height="23" rx="5" fill="#257de0"/>
+<text x="110" y="145.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">2</text>
+<rect x="82" y="104" width="56" height="23" rx="5" fill="#00b894"/>
+<text x="110" y="120.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<path d="M240 75 L240 180" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<text x="240" y="200" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">B (aux)</text>
+<path d="M370 75 L370 180" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<text x="370" y="200" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">C (to)</text>
+<text x="720" y="28" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">1. towerOfHanoi(2, A, B, C)</text>
+<text x="720" y="49" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">move n - 1 disks to B</text>
+<path d="M525 180 L915 180" fill="none" stroke="#191919" stroke-width="1.8"/>
+<path d="M590 75 L590 180" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<text x="590" y="200" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">A (from)</text>
+<rect x="536" y="154" width="108" height="23" rx="5" fill="#f47230"/>
+<text x="590" y="170.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">3</text>
+<path d="M720 75 L720 180" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<text x="720" y="200" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">B (aux)</text>
+<rect x="679" y="154" width="82" height="23" rx="5" fill="#257de0"/>
+<text x="720" y="170.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">2</text>
+<rect x="692" y="129" width="56" height="23" rx="5" fill="#00b894"/>
+<text x="720" y="145.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<path d="M850 75 L850 180" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<text x="850" y="200" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">C (to)</text>
+<text x="240" y="253" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">2. Move disk 3</text>
+<text x="240" y="274" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">from A to C</text>
+<path d="M45 405 L435 405" fill="none" stroke="#191919" stroke-width="1.8"/>
+<path d="M110 300 L110 405" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<text x="110" y="425" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">A (from)</text>
+<path d="M240 300 L240 405" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<text x="240" y="425" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">B (aux)</text>
+<rect x="199" y="379" width="82" height="23" rx="5" fill="#257de0"/>
+<text x="240" y="395.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">2</text>
+<rect x="212" y="354" width="56" height="23" rx="5" fill="#00b894"/>
+<text x="240" y="370.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+<path d="M370 300 L370 405" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<text x="370" y="425" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">C (to)</text>
+<rect x="316" y="379" width="108" height="23" rx="5" fill="#f47230"/>
+<text x="370" y="395.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">3</text>
+<text x="720" y="253" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">3. towerOfHanoi(2, B, C, A)</text>
+<text x="720" y="274" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">move n - 1 disks to C</text>
+<path d="M525 405 L915 405" fill="none" stroke="#191919" stroke-width="1.8"/>
+<path d="M590 300 L590 405" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<text x="590" y="425" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">A (from)</text>
+<path d="M720 300 L720 405" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<text x="720" y="425" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">B (aux)</text>
+<path d="M850 300 L850 405" fill="none" stroke="#c2c2c2" stroke-width="1.8"/>
+<text x="850" y="425" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">C (to)</text>
+<rect x="796" y="379" width="108" height="23" rx="5" fill="#f47230"/>
+<text x="850" y="395.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">3</text>
+<rect x="809" y="354" width="82" height="23" rx="5" fill="#257de0"/>
+<text x="850" y="370.5" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">2</text>
+<rect x="822" y="329" width="56" height="23" rx="5" fill="#00b894"/>
+<text x="850" y="345.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">1</text>
+</svg>

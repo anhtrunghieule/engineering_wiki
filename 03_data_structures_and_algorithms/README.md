@@ -3,7 +3,7 @@
 > How to organize data and solve problems efficiently.
 
 ![Type](https://img.shields.io/badge/Type-Knowledge%20Base-475569?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Planned-94a3b8?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Continuously%20Updating-16a34a?style=flat-square)
 
 ## Overview
 
@@ -21,7 +21,7 @@ Language-level notes on arrays and strings are in [Programming Languages](../02_
 
 ## Status
 
-No notes have been published here yet. The list above describes the intended scope, not existing content.
+[Recursion](01_recursion/recursion.md) is the only topic documented so far. The list above describes the intended scope; other topics will be added as they are studied.
 
 ---
 

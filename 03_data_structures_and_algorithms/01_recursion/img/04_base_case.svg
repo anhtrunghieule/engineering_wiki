@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" role="img">
+<title>Factorial recursion with and without a base case</title>
+<defs><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#257de0"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#00b894"/></marker><marker id="af47230" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f47230"/></marker></defs>
+<rect width="960" height="390" fill="#fff"/>
+<text x="240" y="30" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">With a base case</text>
+<text x="720" y="30" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">Without a base case</text>
+<path d="M480 20 L480 385" fill="none" stroke="#e7e7e7" stroke-width="1.8"/>
+<rect x="90" y="55" width="190" height="40" rx="6" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="185" y="80.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(3) = 3 × f(2)</text>
+<path d="M145 95 L145 119" fill="none" stroke="#257de0" stroke-width="1.8" marker-end="url(#a257de0)"/>
+<path d="M225 121 L225 97" fill="none" stroke="#00b894" stroke-width="1.8" marker-end="url(#a00b894)"/>
+<text x="236" y="113" font-size="13" fill="#00b894" text-anchor="start" font-weight="600">returns 2</text>
+<rect x="90" y="121" width="190" height="40" rx="6" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="185" y="146.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(2) = 2 × f(1)</text>
+<path d="M145 161 L145 185" fill="none" stroke="#257de0" stroke-width="1.8" marker-end="url(#a257de0)"/>
+<path d="M225 187 L225 163" fill="none" stroke="#00b894" stroke-width="1.8" marker-end="url(#a00b894)"/>
+<text x="236" y="179" font-size="13" fill="#00b894" text-anchor="start" font-weight="600">returns 1</text>
+<rect x="90" y="187" width="190" height="40" rx="6" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="185" y="212.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(1) = 1</text>
+<text x="294" y="212" font-size="14" fill="#00b894" text-anchor="start" font-weight="600">stops here</text>
+<text x="240" y="310" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">Each call moves closer to n &lt;= 1,</text>
+<text x="240" y="331" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">then the results travel back up.</text>
+<rect x="620" y="55" width="200" height="38" rx="6" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="720" y="79.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(3) = 3 × f(2)</text>
+<path d="M720 93 L720 111" fill="none" stroke="#257de0" stroke-width="1.8" marker-end="url(#a257de0)"/>
+<rect x="620" y="113" width="200" height="38" rx="6" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="720" y="137.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(2) = 2 × f(1)</text>
+<path d="M720 151 L720 169" fill="none" stroke="#f47230" stroke-width="1.8" marker-end="url(#af47230)"/>
+<rect x="620" y="171" width="200" height="38" rx="6" fill="#fdebe0" stroke="#f47230" stroke-width="1.5"/>
+<text x="720" y="195.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(1) = 1 × f(0)</text>
+<path d="M720 209 L720 227" fill="none" stroke="#f47230" stroke-width="1.8" marker-end="url(#af47230)"/>
+<rect x="620" y="229" width="200" height="38" rx="6" fill="#fdebe0" stroke="#f47230" stroke-width="1.5"/>
+<text x="720" y="253.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(0) = 0 × f(-1)</text>
+<path d="M720 267 L720 285" fill="none" stroke="#f47230" stroke-width="1.8" marker-end="url(#af47230)"/>
+<rect x="620" y="287" width="200" height="38" rx="6" fill="#fdebe0" stroke="#f47230" stroke-width="1.5"/>
+<text x="720" y="311.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">f(-1) = -1 × f(-2)</text>
+<path d="M720 325 L720 343" fill="none" stroke="#f47230" stroke-width="1.8" marker-end="url(#af47230)"/>
+<text x="720" y="362" font-size="14" fill="#f47230" text-anchor="middle" font-weight="600">never stops: stack overflow</text>
+</svg>

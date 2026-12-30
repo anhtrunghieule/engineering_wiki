@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 320" width="930" height="320" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" role="img">
+<title>Trace of sumEven on 4, 2, 5, 6</title>
+<defs><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#257de0"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#00b894"/></marker></defs>
+<rect width="930" height="320" fill="#fff"/>
+<text x="70" y="28" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">call</text>
+<text x="300" y="28" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">elements considered</text>
+<text x="575" y="28" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">a[n - 1]</text>
+<text x="810" y="28" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">returned value</text>
+<rect x="20" y="45" width="100" height="36" rx="6" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="70" y="68.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">s(a, 4)</text>
+<path d="M70 81 L70 97" fill="none" stroke="#257de0" stroke-width="1.8" marker-end="url(#a257de0)"/>
+<path d="M890 99 L890 83" fill="none" stroke="#00b894" stroke-width="1.8" marker-end="url(#a00b894)"/>
+<rect x="205" y="45" width="48" height="36" rx="2" fill="#f6f6f6" stroke="#c2c2c2" stroke-width="1.5"/>
+<text x="229" y="68.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">4</text>
+<rect x="253" y="45" width="48" height="36" rx="2" fill="#f6f6f6" stroke="#c2c2c2" stroke-width="1.5"/>
+<text x="277" y="68.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">2</text>
+<rect x="301" y="45" width="48" height="36" rx="2" fill="#f6f6f6" stroke="#c2c2c2" stroke-width="1.5"/>
+<text x="325" y="68.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">5</text>
+<rect x="349" y="45" width="48" height="36" rx="2" fill="#fdebe0" stroke="#f47230" stroke-width="1.5"/>
+<text x="373" y="68.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">6</text>
+<text x="575" y="68" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">6 is even: add 6</text>
+<rect x="720" y="45" width="180" height="36" rx="6" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="810" y="68.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="600" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">6 + 6 = 12</text>
+<rect x="20" y="99" width="100" height="36" rx="6" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="70" y="122.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">s(a, 3)</text>
+<path d="M70 135 L70 151" fill="none" stroke="#257de0" stroke-width="1.8" marker-end="url(#a257de0)"/>
+<path d="M890 153 L890 137" fill="none" stroke="#00b894" stroke-width="1.8" marker-end="url(#a00b894)"/>
+<rect x="205" y="99" width="48" height="36" rx="2" fill="#f6f6f6" stroke="#c2c2c2" stroke-width="1.5"/>
+<text x="229" y="122.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">4</text>
+<rect x="253" y="99" width="48" height="36" rx="2" fill="#f6f6f6" stroke="#c2c2c2" stroke-width="1.5"/>
+<text x="277" y="122.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">2</text>
+<rect x="301" y="99" width="48" height="36" rx="2" fill="#fdebe0" stroke="#f47230" stroke-width="1.5"/>
+<text x="325" y="122.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">5</text>
+<rect x="349" y="99" width="48" height="36" rx="2" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<text x="575" y="122" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">5 is odd: add 0</text>
+<rect x="720" y="99" width="180" height="36" rx="6" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="810" y="122.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">0 + 6 = 6</text>
+<rect x="20" y="153" width="100" height="36" rx="6" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="70" y="176.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">s(a, 2)</text>
+<path d="M70 189 L70 205" fill="none" stroke="#257de0" stroke-width="1.8" marker-end="url(#a257de0)"/>
+<path d="M890 207 L890 191" fill="none" stroke="#00b894" stroke-width="1.8" marker-end="url(#a00b894)"/>
+<rect x="205" y="153" width="48" height="36" rx="2" fill="#f6f6f6" stroke="#c2c2c2" stroke-width="1.5"/>
+<text x="229" y="176.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">4</text>
+<rect x="253" y="153" width="48" height="36" rx="2" fill="#fdebe0" stroke="#f47230" stroke-width="1.5"/>
+<text x="277" y="176.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">2</text>
+<rect x="301" y="153" width="48" height="36" rx="2" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<rect x="349" y="153" width="48" height="36" rx="2" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<text x="575" y="176" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">2 is even: add 2</text>
+<rect x="720" y="153" width="180" height="36" rx="6" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="810" y="176.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">2 + 4 = 6</text>
+<rect x="20" y="207" width="100" height="36" rx="6" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="70" y="230.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">s(a, 1)</text>
+<path d="M70 243 L70 259" fill="none" stroke="#257de0" stroke-width="1.8" marker-end="url(#a257de0)"/>
+<path d="M890 261 L890 245" fill="none" stroke="#00b894" stroke-width="1.8" marker-end="url(#a00b894)"/>
+<rect x="205" y="207" width="48" height="36" rx="2" fill="#fdebe0" stroke="#f47230" stroke-width="1.5"/>
+<text x="229" y="230.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">4</text>
+<rect x="253" y="207" width="48" height="36" rx="2" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<rect x="301" y="207" width="48" height="36" rx="2" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<rect x="349" y="207" width="48" height="36" rx="2" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<text x="575" y="230" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">4 is even: add 4</text>
+<rect x="720" y="207" width="180" height="36" rx="6" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="810" y="230.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">4 + 0 = 4</text>
+<rect x="20" y="261" width="100" height="36" rx="6" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="70" y="284.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">s(a, 0)</text>
+<rect x="205" y="261" width="48" height="36" rx="2" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<rect x="253" y="261" width="48" height="36" rx="2" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<rect x="301" y="261" width="48" height="36" rx="2" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<rect x="349" y="261" width="48" height="36" rx="2" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<text x="575" y="284" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">base case, n = 0</text>
+<rect x="720" y="261" width="180" height="36" rx="6" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="810" y="284.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">0</text>
+</svg>

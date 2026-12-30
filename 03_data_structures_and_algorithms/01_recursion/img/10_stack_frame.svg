@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 310" width="860" height="310" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" role="img">
+<title>Two stack frames, DrawLine called by DrawSquare</title>
+<defs><marker id="a666666" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666666"/></marker></defs>
+<rect width="860" height="310" fill="#fff"/>
+<text x="480" y="28" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">Top of stack</text>
+<rect x="350" y="42" width="260" height="42" rx="0" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="480" y="68.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">Local variables</text>
+<rect x="350" y="84" width="260" height="42" rx="0" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="480" y="110.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">Return address</text>
+<rect x="350" y="126" width="260" height="42" rx="0" fill="#dcf6f0" stroke="#00b894" stroke-width="1.5"/>
+<text x="480" y="152.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">Parameters</text>
+<rect x="350" y="168" width="260" height="42" rx="0" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="480" y="194.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">Local variables</text>
+<rect x="350" y="210" width="260" height="42" rx="0" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="480" y="236.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">Return address</text>
+<rect x="350" y="252" width="260" height="42" rx="0" fill="#e3effc" stroke="#257de0" stroke-width="1.5"/>
+<text x="480" y="278.04" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">Parameters</text>
+<path d="M230 44 L346 44" fill="none" stroke="#666666" stroke-width="1.8" marker-end="url(#a666666)"/>
+<text x="222" y="49" font-size="14" fill="#191919" text-anchor="end" font-weight="600">Stack Pointer</text>
+<path d="M230 105 L346 105" fill="none" stroke="#666666" stroke-width="1.8" marker-end="url(#a666666)"/>
+<text x="222" y="110" font-size="14" fill="#191919" text-anchor="end" font-weight="600">Frame Pointer</text>
+<path d="M622 46 L632 46 L632 164 L622 164" fill="none" stroke="#666666" stroke-width="1.8"/>
+<text x="646" y="100" font-size="14" fill="#191919" text-anchor="start" font-weight="600">DrawLine frame</text>
+<text x="646" y="121" font-size="13" fill="#666666" text-anchor="start" font-weight="400">running now</text>
+<path d="M622 172 L632 172 L632 290 L622 290" fill="none" stroke="#666666" stroke-width="1.8"/>
+<text x="646" y="226" font-size="14" fill="#191919" text-anchor="start" font-weight="600">DrawSquare frame</text>
+<text x="646" y="247" font-size="13" fill="#666666" text-anchor="start" font-weight="400">caller, waiting</text>
+</svg>
