@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 410" width="860" height="410" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" role="img">
+<title>Left: adding x = (2,4) shifts the line of multiples of v = (2,1). Right: the line through (2,1) and (0,3)</title>
+<rect width="860" height="410" fill="#fff"/>
+<line x1="40.0" y1="356.0" x2="40.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="74.0" y1="356.0" x2="74.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="108.0" y1="356.0" x2="108.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="142.0" y1="356.0" x2="142.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="176.0" y1="356.0" x2="176.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="210.0" y1="356.0" x2="210.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="244.0" y1="356.0" x2="244.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="278.0" y1="356.0" x2="278.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="312.0" y1="356.0" x2="312.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="346.0" y1="356.0" x2="346.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="380.0" y1="356.0" x2="380.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="40.0" y1="356.0" x2="380.0" y2="356.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="40.0" y1="322.0" x2="380.0" y2="322.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="40.0" y1="288.0" x2="380.0" y2="288.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="40.0" y1="254.0" x2="380.0" y2="254.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="40.0" y1="220.0" x2="380.0" y2="220.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="40.0" y1="186.0" x2="380.0" y2="186.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="40.0" y1="152.0" x2="380.0" y2="152.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="40.0" y1="118.0" x2="380.0" y2="118.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="40.0" y1="84.0" x2="380.0" y2="84.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="40.0" y1="50.0" x2="380.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="40.0" y1="288.0" x2="380.0" y2="288.0" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<line x1="176.0" y1="356.0" x2="176.0" y2="50.0" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<line x1="40.0" y1="356.0" x2="380.0" y2="186.0" stroke="#257de0" stroke-width="2" stroke-linecap="round" opacity="0.6" stroke-dasharray="6 5"/>
+<line x1="40.0" y1="254.0" x2="380.0" y2="84.0" stroke="#00b894" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+<line x1="176.0" y1="288.0" x2="238.6" y2="162.7" stroke="#f47230" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="244.0,152.0 244.0,165.4 233.3,160.0" fill="#f47230"/>
+<line x1="176.0" y1="288.0" x2="233.3" y2="259.4" stroke="#257de0" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="244.0,254.0 236.0,264.7 230.6,254.0" fill="#257de0"/>
+<line x1="244.0" y1="152.0" x2="301.3" y2="123.4" stroke="#257de0" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="312.0,118.0 304.0,128.7 298.6,118.0" fill="#257de0"/>
+<circle cx="244.0" cy="152.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="312.0" cy="118.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="176.0" cy="186.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="176.0" cy="288.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<line x1="504.0" y1="356.0" x2="504.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="538.0" y1="356.0" x2="538.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="572.0" y1="356.0" x2="572.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="606.0" y1="356.0" x2="606.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="640.0" y1="356.0" x2="640.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="674.0" y1="356.0" x2="674.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="708.0" y1="356.0" x2="708.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="742.0" y1="356.0" x2="742.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="776.0" y1="356.0" x2="776.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="504.0" y1="356.0" x2="776.0" y2="356.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="504.0" y1="322.0" x2="776.0" y2="322.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="504.0" y1="288.0" x2="776.0" y2="288.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="504.0" y1="254.0" x2="776.0" y2="254.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="504.0" y1="220.0" x2="776.0" y2="220.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="504.0" y1="186.0" x2="776.0" y2="186.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="504.0" y1="152.0" x2="776.0" y2="152.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="504.0" y1="118.0" x2="776.0" y2="118.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="504.0" y1="84.0" x2="776.0" y2="84.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="504.0" y1="50.0" x2="776.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="504.0" y1="288.0" x2="776.0" y2="288.0" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<line x1="606.0" y1="356.0" x2="606.0" y2="50.0" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<line x1="504.0" y1="84.0" x2="776.0" y2="356.0" stroke="#00b894" stroke-width="2.5" stroke-linecap="round" opacity="1"/>
+<line x1="606.0" y1="288.0" x2="663.3" y2="259.4" stroke="#257de0" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="674.0,254.0 666.0,264.7 660.6,254.0" fill="#257de0"/>
+<line x1="606.0" y1="288.0" x2="606.0" y2="198.0" stroke="#f47230" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="606.0,186.0 612.0,198.0 600.0,198.0" fill="#f47230"/>
+<line x1="674.0" y1="254.0" x2="614.5" y2="194.5" stroke="#191919" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="606.0,186.0 618.7,190.2 610.2,198.7" fill="#191919"/>
+<circle cx="674.0" cy="254.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="606.0" cy="186.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="538.0" cy="118.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="606.0" cy="288.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="210.0" y="30.0" font-size="17" fill="#191919" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Shift a line off the origin</text>
+<text x="210.0" y="394.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x + tv with x = (2, 4), v = (2, 1)</text>
+<text x="391.0" y="292.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x</text>
+<text x="166.0" y="58.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">y</text>
+<text x="196.0" y="220.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x</text>
+<text x="214.0" y="307.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">v</text>
+<text x="282.0" y="155.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">v</text>
+<text x="346.0" y="227.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">S</text>
+<text x="74.0" y="225.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">L</text>
+<text x="236.0" y="138.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">t = 0</text>
+<text x="304.0" y="104.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">t = 1</text>
+<text x="150.0" y="176.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">t = −1</text>
+<text x="640.0" y="30.0" font-size="17" fill="#191919" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Line through two points</text>
+<text x="640.0" y="394.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">b + t(b − a) with b − a = (−2, 2)</text>
+<text x="787.0" y="292.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x</text>
+<text x="596.0" y="58.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">y</text>
+<text x="644.0" y="307.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">a</text>
+<text x="592.0" y="237.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">b</text>
+<text x="672.0" y="216.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">b − a</text>
+<text x="726.0" y="256.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">(2, 1), t = −1</text>
+<text x="658.0" y="182.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">(0, 3), t = 0</text>
+<text x="604.0" y="114.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">(−2, 5), t = 1</text>
+<text x="756.0" y="316.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">L</text>
+</svg>

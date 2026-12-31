@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 390" width="830" height="390" font-family="Helvetica, Arial, 'DejaVu Sans', sans-serif" role="img">
+<title>For x = (2,3) and y = (-4,-2), x - y = (6,5) joins the head of y to the head of x and equals x + (-y)</title>
+<rect width="830" height="390" fill="#fff"/>
+<line x1="45.0" y1="329.0" x2="45.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="76.0" y1="329.0" x2="76.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="107.0" y1="329.0" x2="107.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="138.0" y1="329.0" x2="138.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="169.0" y1="329.0" x2="169.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="200.0" y1="329.0" x2="200.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="231.0" y1="329.0" x2="231.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="262.0" y1="329.0" x2="262.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="293.0" y1="329.0" x2="293.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="324.0" y1="329.0" x2="324.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="355.0" y1="329.0" x2="355.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="45.0" y1="329.0" x2="355.0" y2="329.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="45.0" y1="298.0" x2="355.0" y2="298.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="45.0" y1="267.0" x2="355.0" y2="267.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="45.0" y1="236.0" x2="355.0" y2="236.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="45.0" y1="205.0" x2="355.0" y2="205.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="45.0" y1="174.0" x2="355.0" y2="174.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="45.0" y1="143.0" x2="355.0" y2="143.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="45.0" y1="112.0" x2="355.0" y2="112.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="45.0" y1="81.0" x2="355.0" y2="81.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="45.0" y1="50.0" x2="355.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="45.0" y1="205.0" x2="355.0" y2="205.0" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<line x1="200.0" y1="329.0" x2="200.0" y2="50.0" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<line x1="200.0" y1="205.0" x2="255.3" y2="122.0" stroke="#257de0" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="262.0,112.0 260.3,125.3 250.4,118.7" fill="#257de0"/>
+<line x1="200.0" y1="205.0" x2="86.7" y2="261.6" stroke="#f47230" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="76.0,267.0 84.0,256.3 89.4,267.0" fill="#f47230"/>
+<line x1="76.0" y1="267.0" x2="252.8" y2="119.7" stroke="#00b894" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="262.0,112.0 256.6,124.3 248.9,115.1" fill="#00b894"/>
+<circle cx="262.0" cy="112.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="76.0" cy="267.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="200.0" cy="205.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<line x1="465.0" y1="329.0" x2="465.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="496.0" y1="329.0" x2="496.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="527.0" y1="329.0" x2="527.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="558.0" y1="329.0" x2="558.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="589.0" y1="329.0" x2="589.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="620.0" y1="329.0" x2="620.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="651.0" y1="329.0" x2="651.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="682.0" y1="329.0" x2="682.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="713.0" y1="329.0" x2="713.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="744.0" y1="329.0" x2="744.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="775.0" y1="329.0" x2="775.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="465.0" y1="329.0" x2="775.0" y2="329.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="465.0" y1="298.0" x2="775.0" y2="298.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="465.0" y1="267.0" x2="775.0" y2="267.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="465.0" y1="236.0" x2="775.0" y2="236.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="465.0" y1="205.0" x2="775.0" y2="205.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="465.0" y1="174.0" x2="775.0" y2="174.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="465.0" y1="143.0" x2="775.0" y2="143.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="465.0" y1="112.0" x2="775.0" y2="112.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="465.0" y1="81.0" x2="775.0" y2="81.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="465.0" y1="50.0" x2="775.0" y2="50.0" stroke="#ececec" stroke-width="1" stroke-linecap="round" opacity="1"/>
+<line x1="465.0" y1="236.0" x2="775.0" y2="236.0" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<line x1="527.0" y1="329.0" x2="527.0" y2="50.0" stroke="#c2c2c2" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<line x1="527.0" y1="236.0" x2="582.3" y2="153.0" stroke="#257de0" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="589.0,143.0 587.3,156.3 577.4,149.7" fill="#257de0"/>
+<line x1="589.0" y1="143.0" x2="702.3" y2="86.4" stroke="#f47230" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="713.0,81.0 705.0,91.7 699.6,81.0" fill="#f47230"/>
+<line x1="527.0" y1="236.0" x2="703.8" y2="88.7" stroke="#00b894" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<polygon points="713.0,81.0 707.6,93.3 699.9,84.1" fill="#00b894"/>
+<circle cx="589.0" cy="143.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="713.0" cy="81.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<circle cx="527.0" cy="236.0" r="4.5" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="200.0" y="30.0" font-size="17" fill="#191919" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Head of y to head of x</text>
+<text x="200.0" y="374.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">y + (x − y) = x</text>
+<text x="366.0" y="209.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x</text>
+<text x="190.0" y="58.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">y</text>
+<text x="245.0" y="164.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x</text>
+<text x="142.0" y="256.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">y</text>
+<text x="141.0" y="181.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x − y</text>
+<text x="286.0" y="106.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">(2, 3)</text>
+<text x="76.0" y="289.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">(−4, −2)</text>
+<text x="620.0" y="30.0" font-size="17" fill="#191919" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">The same vector as x + (−y)</text>
+<text x="620.0" y="374.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x − y = (6, 5)</text>
+<text x="786.0" y="240.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x</text>
+<text x="517.0" y="58.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">y</text>
+<text x="544.0" y="185.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x</text>
+<text x="645.0" y="100.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">−y</text>
+<text x="646.0" y="170.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">x − y</text>
+<text x="565.0" y="135.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">(2, 3)</text>
+<text x="739.0" y="75.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">(6, 5)</text>
+</svg>

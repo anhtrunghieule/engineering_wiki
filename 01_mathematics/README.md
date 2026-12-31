@@ -14,6 +14,8 @@ This domain collects the mathematics that the rest of the wiki builds on. Notes 
 ```text
 01_mathematics/
 ├── linear_algebra/
+│   ├── 01_vectors_and_spaces/
+│   └── README.md
 └── README.md
 ```
 
@@ -21,15 +23,15 @@ This domain collects the mathematics that the rest of the wiki builds on. Notes 
 
 | Topic | What it covers |
 |---|---|
-| [Linear Algebra](linear_algebra/README.md) | Notes, problem sets, and full solutions for 39 sessions of MIT 18.06: linear systems, vector spaces, orthogonality, determinants, eigenvalues, and the SVD |
+| [Linear Algebra](linear_algebra/README.md) | Vectors and spaces: vector notation, real coordinate spaces, vector operations, unit vectors, and parametric lines |
 
 ## How to use this folder
 
-Open the [Linear Algebra index](linear_algebra/README.md) and follow the sessions in order. For each session, read the notes, try the problem set, and only then check the solutions.
+Open the [Linear Algebra index](linear_algebra/README.md) and follow the units and their lessons in numerical order. Rework the examples by hand before moving on to the next lesson.
 
 ## Status
 
-Linear algebra is the only topic documented so far. Other areas of mathematics will be added as they are studied.
+Linear algebra is the only topic documented so far, and it is still in progress. Other areas of mathematics will be added as they are studied.
 
 ---
 
