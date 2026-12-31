@@ -13,7 +13,7 @@ This domain collects the mathematics that the rest of the wiki builds on. Notes 
 
 ```text
 01_mathematics/
-├── linear_algebra/
+├── 01_linear_algebra/
 │   ├── 01_vectors_and_spaces/
 │   └── README.md
 └── README.md
@@ -23,11 +23,11 @@ This domain collects the mathematics that the rest of the wiki builds on. Notes 
 
 | Topic | What it covers |
 |---|---|
-| [Linear Algebra](linear_algebra/README.md) | Vectors and spaces: vector notation, real coordinate spaces, vector operations, unit vectors, and parametric lines |
+| [Linear Algebra](01_linear_algebra/README.md) | Vectors and spaces: vector notation, real coordinate spaces, vector operations, unit vectors, and parametric lines |
 
 ## How to use this folder
 
-Open the [Linear Algebra index](linear_algebra/README.md) and follow the units and their lessons in numerical order. Rework the examples by hand before moving on to the next lesson.
+Open the [Linear Algebra index](01_linear_algebra/README.md) and follow the units and their lessons in numerical order. Rework the examples by hand before moving on to the next lesson.
 
 ## Status
 

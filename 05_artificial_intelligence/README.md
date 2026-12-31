@@ -17,7 +17,7 @@ This domain is for concept-based notes on artificial intelligence and machine le
 
 ## Related topics
 
-- [Linear Algebra](../01_mathematics/linear_algebra/README.md): the mathematical foundation for many models
+- [Linear Algebra](../01_mathematics/01_linear_algebra/README.md): the mathematical foundation for many models
 - [Certificates](../08_certificates/README.md): current machine learning notes from the Machine Learning Specialization
 
 ## Status

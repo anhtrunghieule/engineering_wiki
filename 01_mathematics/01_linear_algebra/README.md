@@ -12,7 +12,7 @@ This folder contains notes on linear algebra, organized into numbered units and 
 ## Folder structure
 
 ```text
-linear_algebra/
+01_linear_algebra/
 ├── 01_vectors_and_spaces/
 │   └── 01_vectors/
 │       ├── img/
