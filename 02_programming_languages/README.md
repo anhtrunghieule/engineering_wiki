@@ -7,7 +7,7 @@
 
 ## Overview
 
-This domain covers the fundamentals of three programming languages. All three share the same topic numbering, so once you've learned a concept in one language, you can quickly find its counterpart in the others. Each topic also comes with exercises
+C++, Java, and Python share the same numbering for core topics, so once you've learned a concept in one language, you can quickly find its counterpart in the others. Exercises are being added topic by topic.
 
 ## Folder structure
 
@@ -44,7 +44,7 @@ This domain covers the fundamentals of three programming languages. All three sh
 
 ## Status
 
-The shared fundamentals are documented in all three languages. Object-oriented programming in Python and exercises for Java and Python are not available yet.
+Exercises currently cover basics and conditional statements in C++, Java, and Python, plus loop statements in C++. Object-oriented programming in Python is not available yet.
 
 ---
 
