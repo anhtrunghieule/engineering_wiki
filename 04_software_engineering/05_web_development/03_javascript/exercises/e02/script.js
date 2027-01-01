@@ -29,14 +29,14 @@ console.log(new_format + " - " + weight + " kg - €" + baggage_fee);
 weight = 20;
 let pass = false;
 let premium = true;
-console.log ((weight <= 20) && (pass || premium));
+console.log((weight <= 20) && (pass || premium));
 
 weight = 21;
 pass = true;
 premium = true;
-consolde.log ((weight <= 20) && (pass || premium));
+console.log((weight <= 20) && (pass || premium));
 
 weight = 12;
 pass = false;
 premium = false;
-console.log ((weight <= 20) && (pass || premium));
+console.log((weight <= 20) && (pass || premium));
