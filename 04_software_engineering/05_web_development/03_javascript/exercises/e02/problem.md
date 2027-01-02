@@ -2,15 +2,33 @@
 
 [All exercises](../README.md) · [Study notes](../../02_strings_operators.md)
 
-## 1. Clean the destination
+You work at an airport check-in desk. Print a destination code, calculate the baggage fee, and check whether the bag qualifies for express handling.
 
-Given `const city = "  Helsinki  "`, trim the whitespace, take the first three characters, and convert them to uppercase. Log the code and the length of the trimmed name. Keep the original value for comparison.
+## 1. Create a destination code
 
-**Expected output** is `HEL` and `8`. Repeat with `" oslo "` to get `OSL` and `4`.
+```javascript
+const city = "  Helsinki  ";
+```
 
-## 2. Calculate the baggage fee
+1. Use `trim()` to save the city name without the spaces at either end. Keep the original `city` for comparison.
+2. Take the first three characters of the trimmed name and convert them to uppercase.
+3. Print the code and the length of the **full trimmed name**.
+4. Repeat with `" oslo "`.
 
-A passenger pays €6 per whole kilogram above a 20 kg allowance. Use a comparison and a ternary expression to calculate the fee. Use a template literal to produce a label.
+| Original text | Trimmed name | Code | Length |
+| --- | --- | --- | ---: |
+| `"  Helsinki  "` | Helsinki | `HEL` | 8 |
+| `" oslo "` | oslo | `OSL` | 4 |
+
+## 2. Print a baggage label
+
+The first 20 kg are free. Each whole kilogram above 20 kg costs €6.
+
+1. Use a comparison and a ternary expression to choose between an extra fee and zero.
+2. Use a template literal to combine `HEL`, the weight, and the fee.
+3. Run your code once for each weight below.
+
+**Example.** A 23 kg bag is 3 kg over the limit. The fee is 3 × €6 = €18.
 
 | Weight | Expected label |
 | ---: | --- |
@@ -18,9 +36,16 @@ A passenger pays €6 per whole kilogram above a 20 kg allowance. Use a comparis
 | 20 | `HEL - 20 kg - €0` |
 | 23 | `HEL - 23 kg - €18` |
 
-## 3. Check eligibility
+## 3. Check express handling
 
-Express the rule as one Boolean expression. A bag qualifies for express handling if it weighs at most 20 kg and the passenger has either a priority pass or a premium ticket. Test all three cases.
+Write **one Boolean expression** that answers both questions.
+
+- Does the bag weigh 20 kg or less?
+- Does the passenger have a priority pass, a premium ticket, or both?
+
+Both answers must be yes for express handling. Use `||` to group the two passenger options and `&&` to include the weight check.
+
+**Try each row separately.** The first three columns are inputs. Print the result shown in the last column.
 
 | Weight | Pass | Premium | Express |
 | ---: | --- | --- | --- |
