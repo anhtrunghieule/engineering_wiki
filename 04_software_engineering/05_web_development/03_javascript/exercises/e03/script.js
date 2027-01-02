@@ -1,4 +1,4 @@
-//Exercise 1: Classify each stop
+//Exercise 1: Describe every stop
 const parcels = [0, 3, 5, 6, 10];
 
 for (const parcel of parcels) {
